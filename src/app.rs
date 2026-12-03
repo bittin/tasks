@@ -56,10 +56,6 @@ impl Application for AppModel {
     }
 
     fn context_drawer(&self) -> Option<app::context_drawer::ContextDrawer<'_, Self::Message>> {
-        if !self.core.window.show_context {
-            return None;
-        }
-
         let mut drawer = match self.context_page {
             ContextPage::About => app::context_drawer::about(
                 &self.about,
