@@ -49,6 +49,11 @@
   <icon type="remote" height="256" width="256">https://raw.githubusercontent.com/cosmic-ext-orbit/cosmic-ext-tasks/main/resources/icons/hicolor/scalable/apps/icon.svg</icon>
   <launchable type="desktop-id">dev.edfloreshz.Tasks.desktop</launchable>
   <releases>
+    <release version="0.4.3" date="2026-12-09">
+        <description>
+            <p>Added nav bar and context drawer slide animations for a smoother experience.</p>
+        </description>
+    </release>
     <release version="0.4.2" date="2026-11-27">
         <description>
             <p>Brand new app icon! 🎉</p>
